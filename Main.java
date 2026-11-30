@@ -1,15 +1,15 @@
 public class Main {
     public static void main(String[] args) {
-        Aluno aluno = new Aluno("Maria Silva", "111.222.333-44", "Rua A, 123", "2026001");
+        Aluno aluno = new Aluno("Giankarlo Rocha Freire Fernandes de Oliveira", "222.222.222-22", "Rua das Amapolas, 563", "20261198060001");
         
         Professor prof = new Professor(
-            "Carlos Souza", "555.666.777-88", "Av. B, 456", 
-            "FUNC-10", 5500.00, "Ciência da Computação"
+            "Tatiana Amaral Sorrentino", "555.999.999-99", "Av. sei lá, sn", 
+            "FUNC-10", 5500.00, "Tecnologia em Sistemas para Internet"
         );
         
         Coordenador coord = new Coordenador(
-            "Ana Lima", "999.888.777-66", "Rua C, 789", 
-            "FUNC-02", 7200.00, "Engenharia de Software"
+            "Bruno Gomes de Araújo", "999.888.000-00", "Natal, sn", 
+            "FUNC-02", 16000.00, "Tecnologia em Sistemas para Internet"
         );
 
         System.out.println("=== DADOS DO ALUNO ===");
